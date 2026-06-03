@@ -81,7 +81,7 @@ export const broadcastOperations: INodeProperties[] = [
 								liquid_values: '={{$parameter["liquidValues"]}}',
 								contacts: '={{$parameter["contacts"]}}',
 								reply_automation: {
-									ai_agent_id: '={{$parameter["additionalFields"]["aiAgentId"]}}',
+									app_id: '={{$parameter["additionalFields"]["aiAgentId"]}}',
 								},
 							},
 							skip_phone_validation: '={{$parameter["additionalFields"]["skipPhoneValidation"]}}',

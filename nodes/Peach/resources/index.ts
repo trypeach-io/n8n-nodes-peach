@@ -4,6 +4,7 @@ import { messageFields, messageOperations } from './message';
 import { broadcastFields, broadcastOperations } from './broadcast';
 import { conversationFields, conversationOperations } from './conversation';
 import { mediaFields, mediaOperations } from './media';
+import { aiAgentFields, aiAgentOperations } from './aiAgent';
 
 export const resourceOperations: INodeProperties[] = [
 	{
@@ -12,6 +13,10 @@ export const resourceOperations: INodeProperties[] = [
 		type: 'options',
 		noDataExpression: true,
 		options: [
+			{
+				name: 'AI Agent',
+				value: 'aiAgent',
+			},
 			{
 				name: 'Broadcast',
 				value: 'broadcast',
@@ -40,6 +45,7 @@ export const resourceOperations: INodeProperties[] = [
 	...broadcastOperations,
 	...conversationOperations,
 	...mediaOperations,
+	...aiAgentOperations,
 ];
 
 export const resourceFields: INodeProperties[] = [
@@ -48,4 +54,5 @@ export const resourceFields: INodeProperties[] = [
 	...broadcastFields,
 	...conversationFields,
 	...mediaFields,
+	...aiAgentFields,
 ];

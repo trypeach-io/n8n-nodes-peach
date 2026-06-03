@@ -32,7 +32,7 @@ export const messageOperations: INodeProperties[] = [
 								liquid_values: '={{$parameter["liquidValues"]}}',
 								business_phone_number: '={{$parameter["additionalFields"]["businessPhoneNumber"]}}',
 								reply_automation: {
-									ai_agent_id: '={{$parameter["additionalFields"]["aiAgentId"]}}',
+									app_id: '={{$parameter["additionalFields"]["aiAgentId"]}}',
 								},
 							},
 						},
